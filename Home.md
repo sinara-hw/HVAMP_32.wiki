@@ -12,5 +12,6 @@ Features
 - Power consumption 9W idle
 - The same connector as in Zotino/Fastino
 
-![](https://user-images.githubusercontent.com/4325054/137631058-edc3a072-741b-44b2-b70c-dd36626401ca.png)
+
 ![](https://user-images.githubusercontent.com/4325054/194327123-7550b83f-9c0a-4034-8fdc-495eb3b9e2e5.jpg)
+![](https://user-images.githubusercontent.com/4325054/137631058-edc3a072-741b-44b2-b70c-dd36626401ca.png)
